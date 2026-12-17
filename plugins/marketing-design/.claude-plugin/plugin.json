@@ -1,0 +1,27 @@
+{
+  "name": "marketing-design",
+  "displayName": "Marketing Design",
+  "version": "1.0.0",
+  "description": "Design or redesign a marketing website so every page looks like one brand and reflects your taste: homepage, pricing, features, about, customer stories and blog. Sets the typography, color and image style once, then keeps it consistent across the whole site. For startups and small teams who want a modern, professional website without hiring a designer. Optional: the Subframe connector for a theme that updates every page when you change it, and a visual design canvas to edit on.",
+  "author": {
+    "name": "Better Designs",
+    "url": "https://github.com/betterdesignsai"
+  },
+  "homepage": "https://github.com/betterdesignsai/betterdesigns",
+  "repository": "https://github.com/betterdesignsai/betterdesigns",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/main/plugins/marketing-design",
+  "supportUrl": "https://github.com/betterdesignsai/betterdesigns/issues",
+  "privacyPolicyUrl": "https://policies.subframe.com/privacy",
+  "termsOfServiceUrl": "https://policies.subframe.com/tos",
+  "keywords": [
+    "marketing-site",
+    "website",
+    "pricing-page",
+    "brand",
+    "style-guide",
+    "startup",
+    "taste"
+  ]
+}

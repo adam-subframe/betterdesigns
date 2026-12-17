@@ -1,0 +1,27 @@
+{
+  "name": "android-app-design",
+  "displayName": "Android App Design",
+  "version": "1.0.0",
+  "description": "Design or redesign Android app screens that look modern and polished and reflect your taste. Covers the home screen, navigation, lists, forms, settings and dark mode, for small and large phones. Review an existing app to find what looks plain, crowded or generic, then see the new screens before changing your code. Optional: the Subframe connector to lay out every screen on a design canvas and edit it by hand.",
+  "author": {
+    "name": "Better Designs",
+    "url": "https://github.com/betterdesignsai"
+  },
+  "homepage": "https://github.com/betterdesignsai/betterdesigns",
+  "repository": "https://github.com/betterdesignsai/betterdesigns",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/main/plugins/android-app-design",
+  "supportUrl": "https://github.com/betterdesignsai/betterdesigns/issues",
+  "privacyPolicyUrl": "https://policies.subframe.com/privacy",
+  "termsOfServiceUrl": "https://policies.subframe.com/tos",
+  "keywords": [
+    "android",
+    "material-design",
+    "jetpack-compose",
+    "kotlin",
+    "mobile-app",
+    "navigation",
+    "taste"
+  ]
+}

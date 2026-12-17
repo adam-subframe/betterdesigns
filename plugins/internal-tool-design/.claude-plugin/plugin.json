@@ -1,0 +1,27 @@
+{
+  "name": "internal-tool-design",
+  "displayName": "Internal Tool Design",
+  "version": "1.0.0",
+  "description": "Design or redesign internal tools that look professional, reflect your taste and are easy to use: admin panels, employee portals, CRMs, inventory, booking and back-office apps. Organizes dense tables, filters and forms around the job people do, and keeps every screen consistent. See the new screens before touching a tool your team relies on. Optional: the Subframe connector to design every screen from one shared design system on a visual canvas.",
+  "author": {
+    "name": "Better Designs",
+    "url": "https://github.com/betterdesignsai"
+  },
+  "homepage": "https://github.com/betterdesignsai/betterdesigns",
+  "repository": "https://github.com/betterdesignsai/betterdesigns",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/main/plugins/internal-tool-design",
+  "supportUrl": "https://github.com/betterdesignsai/betterdesigns/issues",
+  "privacyPolicyUrl": "https://policies.subframe.com/privacy",
+  "termsOfServiceUrl": "https://policies.subframe.com/tos",
+  "keywords": [
+    "internal-tools",
+    "admin-panel",
+    "crm",
+    "back-office",
+    "data-table",
+    "forms",
+    "taste"
+  ]
+}

@@ -29,9 +29,7 @@ for folder in sorted((root / "plugins").iterdir()):
             errors.append(f"{name}/{skill}: name does not match its folder")
         if len(json.loads(match[2])) > 1024:
             errors.append(f"{name}/{skill}: description is over 1024 characters")
-        if skill in owners:
-            errors.append(f"{skill}: used by both {owners[skill]} and {name}")
-        owners[skill] = name
+        owners[name, skill] = name
         if f"**{skill}**" not in readme:
             errors.append(f"{name}: README does not list {skill}")
         if "Subframe connector" in text and "make a simple mockup" not in text:

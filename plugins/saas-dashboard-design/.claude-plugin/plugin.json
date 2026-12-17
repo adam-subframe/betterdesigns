@@ -1,0 +1,27 @@
+{
+  "name": "saas-dashboard-design",
+  "displayName": "SaaS Dashboard Design",
+  "version": "1.0.0",
+  "description": "Design or redesign a SaaS dashboard or web app so it looks professional and reflects your taste, not a generic template. Pick the numbers that matter, then lay out charts, tables, filters and navigation so people see what to do next. For analytics, CRM, orders, inventory and billing, on desktop and mobile. Review the mockups before changing your code. Optional: the Subframe connector to compare dashboard layouts side by side on a design canvas and edit them by hand.",
+  "author": {
+    "name": "Better Designs",
+    "url": "https://github.com/betterdesignsai"
+  },
+  "homepage": "https://github.com/betterdesignsai/betterdesigns",
+  "repository": "https://github.com/betterdesignsai/betterdesigns",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/main/plugins/saas-dashboard-design",
+  "supportUrl": "https://github.com/betterdesignsai/betterdesigns/issues",
+  "privacyPolicyUrl": "https://policies.subframe.com/privacy",
+  "termsOfServiceUrl": "https://policies.subframe.com/tos",
+  "keywords": [
+    "dashboard",
+    "saas",
+    "web-app",
+    "charts",
+    "tables",
+    "analytics",
+    "taste"
+  ]
+}

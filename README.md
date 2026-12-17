@@ -6,6 +6,18 @@ The goal is one place for the best design skills and plugins, from all over the 
 
 | Plugin | What it's for | Skills |
 | --- | --- | --- |
+| [Product Design](plugins/product-design) | Design a new app or feature before you build it | product-design, user-flow, design-decisions |
+| [SaaS Dashboard Design](plugins/saas-dashboard-design) | Design, redesign or review a SaaS dashboard or web app | saas-dashboard-design, dashboard-metrics, dashboard-redesign, saas-dashboard-review |
+| [Mobile App Design](plugins/mobile-app-design) | Design, redesign or review iPhone and Android app screens | mobile-app-design, mobile-flow, mobile-review |
+| [Android App Design](plugins/android-app-design) | Design, redesign or review an Android app | android-app-design, android-navigation, android-app-redesign, android-app-review |
+| [UI Design](plugins/ui-design) | Improve the UI of any app or website, or design a new screen | ui-design, ui-polish, ui-review |
+| [Internal Tool Design](plugins/internal-tool-design) | Design, redesign or review admin panels and back-office tools | internal-tool-design, admin-panel, dashboard-layout, internal-tool-review |
+| [App Redesign](plugins/app-redesign) | Redesign an app or website that looks generic or dated | app-redesign, website-redesign, design-audit |
+| [Homepage Design](plugins/homepage-design) | Design, redesign or review a homepage or landing page | homepage-design, hero-section, homepage-redesign, homepage-review |
+| [Marketing Design](plugins/marketing-design) | Design a marketing website where every page looks like one brand | marketing-site-design, pricing-page, brand-style |
+| [Online Store Design](plugins/online-store-design) | Design, redesign or review an online store | online-store-design, product-page, cart-checkout, online-store-review |
+| [Client Website Design](plugins/client-website-design) | Design client websites, from first brief to approved design | client-website-design, client-brief, homepage-directions |
+| [Design Variations](plugins/design-variations) | See several design options and pick one | design-variations, compare-designs, combine-designs |
 | [E-Commerce Design](plugins/ecommerce-design) | Design, redesign or review an online store | ecommerce-design, product-page, cart-checkout, ecommerce-review |
 
 ## Install in Claude Code

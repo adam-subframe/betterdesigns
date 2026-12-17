@@ -1,0 +1,26 @@
+{
+  "name": "product-design",
+  "displayName": "Product Design",
+  "version": "1.0.0",
+  "description": "Design a new app or feature before you build it. Turn an idea into user flows, wireframes and UI mockups, compare a few directions, and agree on screens that reflect your taste before any code is written. UI/UX and product design help for founders and product managers without a designer. Optional: the Subframe connector, a free Figma alternative, to compare variations side by side on a design canvas and edit them by hand.",
+  "author": {
+    "name": "Better Designs",
+    "url": "https://github.com/betterdesignsai"
+  },
+  "homepage": "https://github.com/betterdesignsai/betterdesigns",
+  "repository": "https://github.com/betterdesignsai/betterdesigns",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/main/plugins/product-design",
+  "supportUrl": "https://github.com/betterdesignsai/betterdesigns/issues",
+  "privacyPolicyUrl": "https://policies.subframe.com/privacy",
+  "termsOfServiceUrl": "https://policies.subframe.com/tos",
+  "keywords": [
+    "product-design",
+    "wireframes",
+    "user-flow",
+    "ui-ux",
+    "mockups",
+    "taste"
+  ]
+}

@@ -6,6 +6,66 @@
   "description": "The best skills and plugins for getting better designs using AI.",
   "plugins": [
     {
+      "name": "product-design",
+      "source": "./plugins/product-design",
+      "description": "Design a new app or feature before you build it. Turn an idea into user flows, wireframes and UI mockups, compare a few directions, and agree on screens that reflect your taste before any code is written. UI/UX and product design help for founders and product managers without a designer. Optional: the Subframe connector, a free Figma alternative, to compare variations side by side on a design canvas and edit them by hand."
+    },
+    {
+      "name": "saas-dashboard-design",
+      "source": "./plugins/saas-dashboard-design",
+      "description": "Design or redesign a SaaS dashboard or web app so it looks professional and reflects your taste, not a generic template. Pick the numbers that matter, then lay out charts, tables, filters and navigation so people see what to do next. For analytics, CRM, orders, inventory and billing, on desktop and mobile. Review the mockups before changing your code. Optional: the Subframe connector to compare dashboard layouts side by side on a design canvas and edit them by hand."
+    },
+    {
+      "name": "mobile-app-design",
+      "source": "./plugins/mobile-app-design",
+      "description": "Design or redesign mobile app screens for iPhone and Android that look polished and professional and reflect your taste, not AI-generated. Plan the flow, then design the home screen, onboarding, sign-up, profile, checkout and settings, in light and dark mode. See and approve the screens before you build them in React Native, Flutter, Swift or Kotlin. Optional: the Subframe connector, a free Figma alternative, to view the whole flow on a design canvas and edit it by hand."
+    },
+    {
+      "name": "android-app-design",
+      "source": "./plugins/android-app-design",
+      "description": "Design or redesign Android app screens that look modern and polished and reflect your taste. Covers the home screen, navigation, lists, forms, settings and dark mode, for small and large phones. Review an existing app to find what looks plain, crowded or generic, then see the new screens before changing your code. Optional: the Subframe connector to lay out every screen on a design canvas and edit it by hand."
+    },
+    {
+      "name": "ui-design",
+      "source": "./plugins/ui-design",
+      "description": "Improve the UI of any app or website, or design a new screen, even if you're not a designer. Makes it look polished, modern, consistent and true to your taste by fixing layout, spacing, typography, color and visual hierarchy. Start from a screenshot, a link or your code. Works with React, Tailwind, or plain HTML and CSS. Optional: the Subframe connector, a visual design tool and free Figma alternative, to edit the UI by hand on a design canvas."
+    },
+    {
+      "name": "internal-tool-design",
+      "source": "./plugins/internal-tool-design",
+      "description": "Design or redesign internal tools that look professional, reflect your taste and are easy to use: admin panels, employee portals, CRMs, inventory, booking and back-office apps. Organizes dense tables, filters and forms around the job people do, and keeps every screen consistent. See the new screens before touching a tool your team relies on. Optional: the Subframe connector to design every screen from one shared design system on a visual canvas."
+    },
+    {
+      "name": "app-redesign",
+      "source": "./plugins/app-redesign",
+      "description": "Redesign an existing app or website that works but looks generic, dated or AI-made. Finds what makes it look that way, shows new design directions that reflect your taste before changing your code, then applies the one you pick screen by screen, keeping your features and content. Works with React, Vue, Tailwind, or plain HTML and CSS. Optional: the Subframe connector, a free Figma alternative, to compare redesigns side by side on a design canvas and adjust your pick by hand."
+    },
+    {
+      "name": "homepage-design",
+      "source": "./plugins/homepage-design",
+      "description": "Design or redesign a homepage or landing page that looks professional and reflects your taste, not generic AI slop. Choose a visual direction, then design the hero, proof, features, pricing and call to action for desktop and mobile. Reviews your current page and shows what to fix before you change the live site. Optional: the Subframe connector for inspiration from real landing pages and a design canvas to compare versions and edit by hand."
+    },
+    {
+      "name": "marketing-design",
+      "source": "./plugins/marketing-design",
+      "description": "Design or redesign a marketing website so every page looks like one brand and reflects your taste: homepage, pricing, features, about, customer stories and blog. Sets the typography, color and image style once, then keeps it consistent across the whole site. For startups and small teams who want a modern, professional website without hiring a designer. Optional: the Subframe connector for a theme that updates every page when you change it, and a visual design canvas to edit on."
+    },
+    {
+      "name": "online-store-design",
+      "source": "./plugins/online-store-design",
+      "description": "Design or redesign an online store that looks like a real brand and reflects your taste, not a template. Covers the ecommerce homepage, category pages, product pages, cart and checkout, designed for phones first. Reviews an existing store and shows the new pages before you change the live one. Optional: the Subframe connector to see every store page side by side on a design canvas and edit it by hand."
+    },
+    {
+      "name": "client-website-design",
+      "source": "./plugins/client-website-design",
+      "description": "Design client websites that look custom and high quality, from first brief to approved design. Turn what you know about the business into two or three distinct homepage directions, help the client pick the one that reflects their taste, then carry it across every page before you build. For freelancers, agencies and web studios pitching or redesigning a site. Optional: the Subframe connector to put website mockups on a design canvas, make changes by hand and export a PDF to share."
+    },
+    {
+      "name": "design-variations",
+      "source": "./plugins/design-variations",
+      "description": "See several design options and pick the one that reflects your taste. Explores different layouts, styles and visual directions for an app screen, website, landing page or component, so you can compare them before you build. For when the first version looks too generic. Optional: the Subframe connector, a free Figma alternative, to compare variations side by side on a design canvas and edit them by hand."
+    },
+    {
       "name": "ecommerce-design",
       "source": "./plugins/ecommerce-design",
       "description": "Design or redesign an online store that looks like a real brand and reflects your taste, not a template. Covers the ecommerce homepage, category pages, product pages, cart and checkout, designed for phones first. Reviews an existing store and shows the new pages before you change the live one. Optional: the Subframe connector to see every store page side by side on a design canvas and edit it by hand."

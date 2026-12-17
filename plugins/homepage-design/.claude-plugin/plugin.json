@@ -1,0 +1,27 @@
+{
+  "name": "homepage-design",
+  "displayName": "Homepage Design",
+  "version": "1.0.0",
+  "description": "Design or redesign a homepage or landing page that looks professional and reflects your taste, not generic AI slop. Choose a visual direction, then design the hero, proof, features, pricing and call to action for desktop and mobile. Reviews your current page and shows what to fix before you change the live site. Optional: the Subframe connector for inspiration from real landing pages and a design canvas to compare versions and edit by hand.",
+  "author": {
+    "name": "Better Designs",
+    "url": "https://github.com/betterdesignsai"
+  },
+  "homepage": "https://github.com/betterdesignsai/betterdesigns",
+  "repository": "https://github.com/betterdesignsai/betterdesigns",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/main/plugins/homepage-design",
+  "supportUrl": "https://github.com/betterdesignsai/betterdesigns/issues",
+  "privacyPolicyUrl": "https://policies.subframe.com/privacy",
+  "termsOfServiceUrl": "https://policies.subframe.com/tos",
+  "keywords": [
+    "landing-page",
+    "homepage",
+    "hero-section",
+    "website",
+    "copywriting",
+    "call-to-action",
+    "taste"
+  ]
+}

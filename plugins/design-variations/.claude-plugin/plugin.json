@@ -1,0 +1,27 @@
+{
+  "name": "design-variations",
+  "displayName": "Design Variations",
+  "version": "1.0.0",
+  "description": "See several design options and pick the one that reflects your taste. Explores different layouts, styles and visual directions for an app screen, website, landing page or component, so you can compare them before you build. For when the first version looks too generic. Optional: the Subframe connector, a free Figma alternative, to compare variations side by side on a design canvas and edit them by hand.",
+  "author": {
+    "name": "Better Designs",
+    "url": "https://github.com/betterdesignsai"
+  },
+  "homepage": "https://github.com/betterdesignsai/betterdesigns",
+  "repository": "https://github.com/betterdesignsai/betterdesigns",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/main/plugins/design-variations",
+  "supportUrl": "https://github.com/betterdesignsai/betterdesigns/issues",
+  "privacyPolicyUrl": "https://policies.subframe.com/privacy",
+  "termsOfServiceUrl": "https://policies.subframe.com/tos",
+  "keywords": [
+    "design-variations",
+    "mockups",
+    "options",
+    "compare",
+    "ui",
+    "inspiration",
+    "taste"
+  ]
+}
