@@ -1,0 +1,14 @@
+{
+  "name": "betterdesigns",
+  "owner": {
+    "name": "Better Designs"
+  },
+  "description": "The best skills and plugins for getting better designs using AI.",
+  "plugins": [
+    {
+      "name": "ecommerce-design",
+      "source": "./plugins/ecommerce-design",
+      "description": "Design or redesign an online store that looks like a real brand and reflects your taste, not a template. Covers the ecommerce homepage, category pages, product pages, cart and checkout, designed for phones first. Reviews an existing store and shows the new pages before you change the live one. Optional: the Subframe connector to see every store page side by side on a design canvas and edit it by hand."
+    }
+  ]
+}
