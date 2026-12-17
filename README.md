@@ -15,7 +15,6 @@ The goal is one place for the best design skills and plugins, from all over the 
 | [App Redesign](plugins/app-redesign) | Redesign an app or website that looks generic or dated | app-redesign, website-redesign, design-audit |
 | [Homepage Design](plugins/homepage-design) | Design, redesign or review a homepage or landing page | homepage-design, hero-section, homepage-redesign, homepage-review |
 | [Marketing Design](plugins/marketing-design) | Design a marketing website where every page looks like one brand | marketing-site-design, pricing-page, brand-style |
-| [Online Store Design](plugins/online-store-design) | Design, redesign or review an online store | online-store-design, product-page, cart-checkout, online-store-review |
 | [Client Website Design](plugins/client-website-design) | Design client websites, from first brief to approved design | client-website-design, client-brief, homepage-directions |
 | [Design Variations](plugins/design-variations) | See several design options and pick one | design-variations, compare-designs, combine-designs |
 | [E-Commerce Design](plugins/ecommerce-design) | Design, redesign or review an online store | ecommerce-design, product-page, cart-checkout, ecommerce-review |

@@ -51,11 +51,6 @@
       "description": "Design or redesign a marketing website so every page looks like one brand and reflects your taste: homepage, pricing, features, about, customer stories and blog. Sets the typography, color and image style once, then keeps it consistent across the whole site. For startups and small teams who want a modern, professional website without hiring a designer. Optional: the Subframe connector for a theme that updates every page when you change it, and a visual design canvas to edit on."
     },
     {
-      "name": "online-store-design",
-      "source": "./plugins/online-store-design",
-      "description": "Design or redesign an online store that looks like a real brand and reflects your taste, not a template. Covers the ecommerce homepage, category pages, product pages, cart and checkout, designed for phones first. Reviews an existing store and shows the new pages before you change the live one. Optional: the Subframe connector to see every store page side by side on a design canvas and edit it by hand."
-    },
-    {
       "name": "client-website-design",
       "source": "./plugins/client-website-design",
       "description": "Design client websites that look custom and high quality, from first brief to approved design. Turn what you know about the business into two or three distinct homepage directions, help the client pick the one that reflects their taste, then carry it across every page before you build. For freelancers, agencies and web studios pitching or redesigning a site. Optional: the Subframe connector to put website mockups on a design canvas, make changes by hand and export a PDF to share."
