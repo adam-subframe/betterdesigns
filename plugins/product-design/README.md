@@ -1,12 +1,13 @@
 # Product Design
 
-Design a new app or feature before you build it. Turn an idea into user flows, wireframes and UI mockups, compare a few directions, and agree on screens that reflect your taste before any code is written. UI/UX and product design help for founders and product managers without a designer.
+Design a new app or feature before you build it. Turn an idea into user flows, wireframes and UI mockups, compare a few directions, and agree on screens that reflect your taste before any code is written. Reviews your app or mockup and shows where people might get stuck. UI/UX and product design help for founders and product managers without a designer.
 
 ## Try asking
 
 - "I have an idea for an app that helps neighbors share tools. Design it before we build anything."
 - "Map the steps from opening the app to booking a first lesson."
 - "Should editing open in a popup or on its own page?"
+- "Here are the wireframes for my app. Where would someone get stuck booking their first lesson?"
 
 ## What's inside
 
@@ -15,6 +16,7 @@ Design a new app or feature before you build it. Turn an idea into user flows, w
 | **product-design** | Design a new app or feature before building it: turn an idea into screens, compare a few directions and agree on one that reflects your taste before any code is written. |
 | **user-flow** | Map the steps someone takes through an app or website, from where they start to the moment they're done, then find steps to cut. |
 | **design-decisions** | Work through a product design choice and write down what was decided and why. |
+| **product-review** | Review an app, feature or flow to find where people might get stuck, then show a fixed version. |
 
 You see the design first. Your app or website changes only after you say yes. The plugin contains no scripts.
 

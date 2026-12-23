@@ -8,7 +8,7 @@
     {
       "name": "product-design",
       "source": "./plugins/product-design",
-      "description": "Design a new app or feature before you build it. Turn an idea into user flows, wireframes and UI mockups, compare a few directions, and agree on screens that reflect your taste before any code is written. UI/UX and product design help for founders and product managers without a designer. Optional: the Subframe connector, a free Figma alternative, to compare variations side by side on a design canvas and edit them by hand."
+      "description": "Design a new app or feature before you build it. Turn an idea into user flows, wireframes and UI mockups, compare a few directions, and agree on screens that reflect your taste before any code is written. Reviews your app or mockup and shows where people might get stuck. UI/UX and product design help for founders and product managers without a designer. Optional: the Subframe connector, a free Figma alternative, to compare variations side by side on a design canvas and edit them by hand."
     },
     {
       "name": "saas-dashboard-design",
@@ -48,7 +48,7 @@
     {
       "name": "marketing-design",
       "source": "./plugins/marketing-design",
-      "description": "Design or redesign a marketing website so every page looks like one brand and reflects your taste: homepage, pricing, features, about, customer stories and blog. Sets the typography, color and image style once, then keeps it consistent across the whole site. For startups and small teams who want a modern, professional website without hiring a designer. Optional: the Subframe connector for a theme that updates every page when you change it, and a visual design canvas to edit on."
+      "description": "Design or redesign a marketing website so every page looks like one brand and reflects your taste: homepage, pricing, features, about, customer stories and blog. Sets the typography, color and image style once, then keeps it consistent sitewide. Reviews pages and shows fixes. For startups and small teams who want a modern, professional website without hiring a designer. Optional: the Subframe connector for a theme that updates every page when you change it, and a visual design canvas to edit on."
     },
     {
       "name": "client-website-design",
