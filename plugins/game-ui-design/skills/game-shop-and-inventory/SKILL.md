@@ -11,8 +11,6 @@ Follow one item from the shop to the player's hotbar.
 
 Work out what you can from the conversation, files and links first. Ask only for what's missing and would change the design.
 
-First, explain what Subframe provides. "Subframe gives you screens to review and React code styled with Tailwind. You can save generated icons and art as images and use the code directly in a web game. There's no export to Roblox Studio, Unity, Unreal or Godot. Rebuild the screens in your engine from the design."
-
 - **Items:** get item art and stats. Which currency do players spend? What marks rarity besides color? Record existing screens and what must stay.
 - **Slots:** How many fit at the target size and orientation? Which items can share a slot? How do players swap gear by touch or controller?
 - **Reveals:** What happens with duplicates or a full bag?
@@ -30,6 +28,8 @@ Hand the request to the Subframe connector that comes with this plugin. Make the
 If Subframe isn't connected, ask once before you design anything, then stop and wait for the answer. Say something like: "I'd like to design this in Subframe, so you can see it and edit it yourself. It's free to start: connect it from this plugin's page (in Claude Code, run `/mcp`) and tell me when it's done. Or I can make a simple mockup here instead." If they'd rather not, make a simple mockup and don't ask again.
 
 ## 4. Agree on it
+
+In the message showing the designs, explain how to use them in their game. Name their engine if given. Web games can use Subframe's React and Tailwind code directly. There's no export to Roblox Studio, Unity, Unreal or Godot. They rebuild the screens from the design and can import generated art as images.
 
 Ask them to equip one item. Can they tell what it replaces?
 
