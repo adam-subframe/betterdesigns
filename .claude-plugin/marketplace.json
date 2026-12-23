@@ -78,7 +78,7 @@
     {
       "name": "game-ui-design",
       "source": "./plugins/game-ui-design",
-      "description": "Design or redesign game UI that matches your game's art and reflects your taste. Covers menus, HUDs, shops and inventories. Subframe gives you screens to review and React code styled with Tailwind. You can save generated icons and art as images and use the code directly in a web game. There's no export to Roblox Studio, Unity, Unreal or Godot. Rebuild the screens in your engine from the design. Optional: the Subframe connector to compare screens on a design canvas and edit them by hand."
+      "description": "Design or redesign game UI that matches your game's art and reflects your taste. Covers menus, HUDs, shops and inventories. On your computer, Claude can rebuild an approved design in Roblox Studio. Web games can use the React and Tailwind code directly. There's no export to Unity, Unreal or Godot, so you rebuild the screens yourself. Optional: the Subframe connector to compare screens on a design canvas and edit them by hand."
     },
     {
       "name": "portfolio-website-design",

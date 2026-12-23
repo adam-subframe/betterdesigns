@@ -31,7 +31,7 @@ If Subframe isn't connected, ask once before you design anything, then stop and 
 
 ## 4. Agree on it
 
-In the message showing the designs, explain how to use them in their game. Name their engine if given. Web games can use Subframe's React and Tailwind code directly. There's no export to Roblox Studio, Unity, Unreal or Godot. They rebuild the screens from the design and can import generated art as images.
+In the message showing the designs, explain how to use them in their game. Name their engine if given. Web games can use Subframe's React and Tailwind code directly. Offer to rebuild approved designs in Roblox Studio on their computer with `build-in-roblox`. There's no export to Unity, Unreal or Godot. They rebuild screens themselves and can import generated art as images.
 
 Walk through a rematch. Ask which parts feel out of place.
 
