@@ -64,6 +64,26 @@
       "name": "ecommerce-design",
       "source": "./plugins/ecommerce-design",
       "description": "Design or redesign an online store that looks like a real brand and reflects your taste, not a template. Covers the ecommerce homepage, category pages, product pages, cart and checkout, designed for phones first. Reviews an existing store and shows the new pages before you change the live one. Optional: the Subframe connector to see every store page side by side on a design canvas and edit it by hand."
+    },
+    {
+      "name": "small-business-website-design",
+      "source": "./plugins/small-business-website-design",
+      "description": "Design or redesign a website for your small business or community group. Compare homepage ideas using your photos and words, then pick the one that reflects your taste. Show visitors your services, menu or prices and how to call, message, request a quote or book. See where someone using a phone might get stuck on your current site. Optional: the Subframe connector to compare pages side by side on a design canvas and edit them by hand."
+    },
+    {
+      "name": "learning-app-design",
+      "source": "./plugins/learning-app-design",
+      "description": "Design or redesign a learning app that reflects your taste and shows students what to study next. Lay out the home screen, course list or level map. Walk through a lesson or quiz, including what a student sees after a wrong answer. Give teachers and parents their own views of student progress. Design a course page or catalog to help people choose a class. Optional: the Subframe connector to see the screens side by side on a design canvas and edit them by hand."
+    },
+    {
+      "name": "game-ui-design",
+      "source": "./plugins/game-ui-design",
+      "description": "Design or redesign game UI that matches your game's art and reflects your taste. Covers menus, HUDs, shops and inventories. Subframe gives you screens to review and React code styled with Tailwind. You can save generated icons and art as images and use the code directly in a web game. There's no export to Roblox Studio, Unity, Unreal or Godot. Rebuild the screens in your engine from the design. Optional: the Subframe connector to compare screens on a design canvas and edit them by hand."
+    },
+    {
+      "name": "portfolio-website-design",
+      "source": "./plugins/portfolio-website-design",
+      "description": "Design or redesign a personal portfolio website that reflects your taste. See your own projects in different layouts before you pick one. Turn your resume into a one-page site, walk a recruiter through a project or let someone browse your photos and ask about a shoot. Optional: the Subframe connector to compare layouts side by side on a design canvas and edit them by hand."
     }
   ]
 }

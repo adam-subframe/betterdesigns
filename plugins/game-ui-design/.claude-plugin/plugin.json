@@ -1,0 +1,29 @@
+{
+  "name": "game-ui-design",
+  "displayName": "Game UI Design",
+  "version": "1.0.0",
+  "description": "Design or redesign game UI that matches your game's art and reflects your taste. Covers menus, HUDs, shops and inventories. Subframe gives you screens to review and React code styled with Tailwind. You can save generated icons and art as images and use the code directly in a web game. There's no export to Roblox Studio, Unity, Unreal or Godot. Rebuild the screens in your engine from the design. Optional: the Subframe connector to compare screens on a design canvas and edit them by hand.",
+  "author": {
+    "name": "Better Designs",
+    "url": "https://github.com/betterdesignsai"
+  },
+  "homepage": "https://github.com/betterdesignsai/betterdesigns",
+  "repository": "https://github.com/betterdesignsai/betterdesigns",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/main/plugins/game-ui-design",
+  "supportUrl": "https://github.com/betterdesignsai/betterdesigns/issues",
+  "privacyPolicyUrl": "https://policies.subframe.com/privacy",
+  "termsOfServiceUrl": "https://policies.subframe.com/tos",
+  "keywords": [
+    "game-ui",
+    "roblox",
+    "game-menu",
+    "hud",
+    "game-shop",
+    "inventory",
+    "hotbar",
+    "game-icons",
+    "taste"
+  ]
+}

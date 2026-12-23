@@ -18,6 +18,10 @@ The goal is one place for the best design skills and plugins, from all over the 
 | [Client Website Design](plugins/client-website-design) | Design client websites, from first brief to approved design | client-website-design, client-brief, homepage-directions |
 | [Design Variations](plugins/design-variations) | See several design options and pick one | design-variations, compare-designs, combine-designs |
 | [E-Commerce Design](plugins/ecommerce-design) | Design, redesign or review an online store | ecommerce-design, product-page, cart-checkout, ecommerce-review |
+| [Small Business Website Design](plugins/small-business-website-design) | Design, redesign or review a website for your small business or community group | small-business-website-design, quote-and-booking-page, small-business-website-review |
+| [Learning App Design](plugins/learning-app-design) | Design or redesign a learning app, quiz, lesson or course page | learning-app-design, lesson-and-quiz-design, course-page-design |
+| [Game UI Design](plugins/game-ui-design) | Design or redesign game menus, HUDs, shops and inventories | game-ui-design, game-hud, game-shop-and-inventory |
+| [Portfolio Website Design](plugins/portfolio-website-design) | Design or redesign your own portfolio website, case studies or gallery | portfolio-website-design, portfolio-projects |
 
 ## Install in Claude Code
 
